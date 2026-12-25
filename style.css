@@ -26,6 +26,11 @@ mark { color: inherit; border-radius: 0.3em; padding: 0 0.15em; -webkit-box-deco
 mark.cloud { background: var(--cloud); } mark.rain { background: var(--rain); } mark.time { background: var(--time); } mark.lime { background: var(--lime-soft); }
 .lede { font-size: 19px; }
 .practical::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--lime); margin-right: 10px; vertical-align: middle; }
+.days { margin: 16px 0 0; }
+.days dt { color: var(--muted); font-size: 15px; padding-top: 16px; border-top: 1px solid var(--line); }
+.days dd { margin: 4px 0 18px; font: 600 20px/1.5 Sora, sans-serif; letter-spacing: -0.01em; }
+.days .practical { display: block; margin-top: 8px; font: 400 16px/1.5 Manrope, sans-serif; letter-spacing: 0; }
+.get { margin-top: 40px; }
 .soon, footer { color: var(--muted); }
 footer { border-top: 1px solid var(--line); padding-top: 16px; padding-bottom: 32px; font-size: 14px; }
 
